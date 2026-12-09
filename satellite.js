@@ -66,12 +66,12 @@ var aIMG = [
   // 3
   [
     "Satellite NA (inverted)",
-    "invert|https://cdn.star.nesdis.noaa.gov/GOES16/ABI/SECTOR/can/GEOCOLOR/GOES16-CAN-GEOCOLOR-1125x560.gif",
+    "invert|https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/can/GEOCOLOR/GOES19-CAN-GEOCOLOR-1125x560.gif",
   ],
   // 4
   [
     "Satellite Local (inverted)",
-    "invert|https://cdn.star.nesdis.noaa.gov/GOES16/GLM/SECTOR/cgl/EXTENT3/GOES16-CGL-EXTENT3-600x600.gif",
+    "invert|https://cdn.star.nesdis.noaa.gov/GOES19/GLM/SECTOR/cgl/EXTENT3/GOES19-CGL-EXTENT3-600x600.gif",
   ],
 ];
 
