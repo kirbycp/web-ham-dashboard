@@ -17,7 +17,7 @@ var aURL = [
   [
     "2196F3",
     "CONTEST",
-    "https://www.contestcalendar.com/fivewkcal.html",
+    "https://www.contestcalendar.com/fivewkcal.php",
     "1",
   ],
   ["2196F3", "DX CLUSTER", "https://dxcluster.ha8tks.hu/map/", "1"],
@@ -36,7 +36,6 @@ var aURL = [
     "1",
     "R"
   ],
-  ["2196F3", "TIME.IS", "https://time.is/", "1", "R"],
   [
     "2196F3",
     "WEATHER",
@@ -67,7 +66,7 @@ var aIMG = [
   ],
   [
     "SATELLITE CAN",
-    "https://cdn.star.nesdis.noaa.gov/GOES16/GLM/SECTOR/can/EXTENT3/GOES16-CAN-EXTENT3-1125x560.gif",
+    "https://cdn.star.nesdis.noaa.gov/GOES19/GLM/SECTOR/can/EXTENT3/GOES19-CAN-EXTENT3-1125x560.gif",
   ],
   [
     "",
@@ -88,11 +87,11 @@ var aIMG = [
   ],
   [
     "",
-    "https://cdn.star.nesdis.noaa.gov/GOES16/ABI/CONUS/GEOCOLOR/GOES16-CONUS-GEOCOLOR-625x375.gif",
+    "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/GOES19-CONUS-GEOCOLOR-625x375.gif",
   ],
   [
     "",
-    "https://cdn.star.nesdis.noaa.gov/GOES16/ABI/SECTOR/sp/GEOCOLOR/GOES16-SP-GEOCOLOR-600x600.gif",
+    "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/sp/GEOCOLOR/GOES19-SP-GEOCOLOR-600x600.gif",
   ],
   [
     "", 
